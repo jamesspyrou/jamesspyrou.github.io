@@ -511,7 +511,7 @@ input[type="reset"].default:not(:disabled):active {
     vertical-align: middle;
     object-fit: contain;
     image-rendering: pixelated;
-    margin-right: 2px;
+    margin-right: 1px;
 }
 
 #status-back-to-top-text { 
