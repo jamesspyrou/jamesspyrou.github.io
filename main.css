@@ -493,8 +493,7 @@ input[type="reset"].default:not(:disabled):active {
     width: 100%;
 	cursor: pointer;
 	position: relative;
-    top: 1px;
-	left: 2px; 
+	left: 1px; 
 }
 
 #status-back-to-top:hover {
@@ -513,6 +512,11 @@ input[type="reset"].default:not(:disabled):active {
     object-fit: contain;
     image-rendering: pixelated;
     margin-right: 2px;
+}
+
+#status-back-to-top-text { 
+	position: relative;
+	top: 1px;
 }
 
 #status-current-page {
