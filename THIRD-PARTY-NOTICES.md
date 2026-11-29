@@ -82,9 +82,10 @@ The following files are excluded from proprietary copyright claims and remain go
 	The following icon files are used on this website:  
     /files/certificate-1.png  
     /files/document-1.png  
-    /files/homepage-1.png  
     /files/mailbox_world-2.png  
     /files/scienc_4-2.png  
+	/files/go-home.png
+	/files/go-top.png
 These are icons originating from the Microsoft Windows 98 operating system. They were obtained from the Windows Icons gallery maintained by Alex Meub. The icons remain the property of their respective copyrightholders. No claim of ownership over these assets is made. No explicit licence for their redistribution or reuse was identified.  
 
 ----------------------------------------------------------------------
