@@ -89,9 +89,12 @@ The following files are excluded from proprietary copyright claims and remain go
 	These are icons originating from the Microsoft Windows 98 operating system. They were obtained from the Windows Icons gallery maintained by Alex Meub. The icons remain the property of their respective copyrightholders. No claim of ownership over these assets is made. No explicit licence for their redistribution or reuse was identified.  
 
 ----------------------------------------------------------------------
-9. /files/go-top.png, /files/go-home.png  
-	Author: Evgeny Dobromilsky ("nestoris")  
+9. Win98SE Icons  
 	Source: Win98SE (https://github.com/nestoris/Win98SE)  
+	Author: Evgeny Dobromilsky ("nestoris")  
+	Files used:  
+	/files/go-top.png  
+	/files/go-home.png  
 	Licence: GNU General Public License v2.0 (GPL-2.0). https://github.com/nestoris/Win98SE/blob/main/LICENSE  
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
