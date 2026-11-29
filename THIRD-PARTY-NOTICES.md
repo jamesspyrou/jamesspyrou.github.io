@@ -33,8 +33,8 @@ The following files are excluded from proprietary copyright claims and remain go
 ----------------------------------------------------------------------
 3. /files/webamp.bundle.min.js  
    Project: Webamp (https://github.com/captbaritone/webamp)   
-   Copyright © 2015 Jordan Eldredge, with bundled sub-dependencies including classnames (Copyright (c) 2017 Jed Watson).  
-   License: MIT License (https://raw.githubusercontent.com/captbaritone/webamp/refs/heads/master/LICENSE.txt)  
+   Copyright © 2015 Jordan Eldredge, with bundled sub-dependencies including 'classnames' Copyright © 2017 Jed Watson.  
+   License: MIT License. https://raw.githubusercontent.com/captbaritone/webamp/refs/heads/master/LICENSE.txt  
 
 ----------------------------------------------------------------------
 4. /files/os-8.wsz  
@@ -71,7 +71,7 @@ The following files are excluded from proprietary copyright claims and remain go
 	Artist: Brother Android (Harrison Lemke)  
 	Album / Label: October November December (Flowerpot Records, released May 3, 2019)  
 	Source: https://flowerpotrecords.bandcamp.com/track/the-stars-come-out  
-	License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/)  
+	License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). https://creativecommons.org/licenses/by-nc-sa/4.0/   
 	Modifications: None (unmodified original audio file).  
 
 ----------------------------------------------------------------------
@@ -79,21 +79,27 @@ The following files are excluded from proprietary copyright claims and remain go
 	Source: https://windowsicons.alexmeub.com/  
 	Gallery curator: Alex Meub (https://alexmeub.com/)  
 	Original source: Microsoft Windows 98 OS icons.  
-	The following icon files are used on this website:  
+	Files used:  
     /files/certificate-1.png  
     /files/document-1.png  
     /files/mailbox_world-2.png  
     /files/scienc_4-2.png  
 	/files/go-home.png
 	/files/go-top.png
-These are icons originating from the Microsoft Windows 98 operating system. They were obtained from the Windows Icons gallery maintained by Alex Meub. The icons remain the property of their respective copyrightholders. No claim of ownership over these assets is made. No explicit licence for their redistribution or reuse was identified.  
+	These are icons originating from the Microsoft Windows 98 operating system. They were obtained from the Windows Icons gallery maintained by Alex Meub. The icons remain the property of their respective copyrightholders. No claim of ownership over these assets is made. No explicit licence for their redistribution or reuse was identified.  
 
 ----------------------------------------------------------------------
-9. /files/clouds.jpg  
-Windows 9x Clouds Background Remake  
-Author: BrianMatte  
-Source: https://www.deviantart.com/brianmatte/art/Windows-9x-Clouds-Remake-196472594  
-Original author's blog: https://brianmatte.blogspot.com/2011/02/windows-9x-clouds-remake.html  
-License: Creative Commons Attribution-NonCommercial-NoDerivatives 3.0
-(CC BY-NC-ND 3.0). https://creativecommons.org/licenses/by-nc-nd/3.0/  
-Description: An original recreation of the Windows 9x "Clouds" desktop wallpaper, created from scratch using Microsoft's original wallpaper as a visual reference. The image is reproduced under the terms of the above license.  
+9. /files/go-top.png, /files/go-home.png  
+	Author: Evgeny Dobromilsky ("nestoris")  
+	Source: Win98SE (https://github.com/nestoris/Win98SE)  
+	Licence: GNU General Public License v2.0 (GPL-2.0). https://github.com/nestoris/Win98SE/blob/main/LICENSE  
+	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
+
+----------------------------------------------------------------------
+10. /files/clouds.jpg  
+	Windows 9x Clouds Background Image Remake  
+	Author: BrianMatte  
+	Source: https://www.deviantart.com/brianmatte/art/Windows-9x-Clouds-Remake-196472594  
+	Original author's blog: https://brianmatte.blogspot.com/2011/02/windows-9x-clouds-remake.html  
+	License: Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 (CC BY-NC-ND 3.0). https://creativecommons.org/licenses/by-nc-nd/3.0/  
+	Description: An original recreation of the Windows 9x "Clouds" desktop wallpaper, created from scratch using Microsoft's original wallpaper as a visual reference. The image is reproduced under the terms of the above license.  

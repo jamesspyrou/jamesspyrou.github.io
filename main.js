@@ -1,17 +1,8 @@
-/* ==========================================================================
-   Page setup
-   ========================================================================== */
-
-// Flag that JavaScript is available (lets CSS target .js)
-document.documentElement.className += ' js';
-
-// Set the footer copyright year
+// Get copyright year
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
 
-/* ==========================================================================
-   Webamp music player (loaded on demand)
-   ========================================================================== */
+// Webamp 
 
 (function () {
     var BUNDLE = '/files/webamp.bundle.min.js';
@@ -23,7 +14,7 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
     var container = document.getElementById('app');
     var attribution = document.getElementById('music-attribution');
 
-    // ----- Player configuration: skins, track list, window layout -----
+    // Player configuration
     var config = {
         initialSkin: {
             url: '/files/os-8.wsz'
@@ -61,13 +52,12 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
         }
     };
 
-    // ----- Toggle button state -----
     function setActive(on) {
         toggle.className = on ? 'nav_link_active' : 'nav_link';
         toggle.setAttribute('aria-pressed', on ? 'true' : 'false');
     }
 
-    // ----- Lazy-load the Webamp bundle -----
+    // Load Webamp bundle 
     function loadBundle(cb) {
         if (window.Webamp) return cb();
 
@@ -81,7 +71,7 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
         document.head.appendChild(s);
     }
 
-    // ----- Open the player -----
+    // Open Webamp 
     function open() {
         if (webamp || loading) return;
 
@@ -96,7 +86,6 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
                 loading = false;
                 attribution.hidden = false;
 
-                // Hide the playlist and equalizer windows
                 webamp.store.dispatch({
                     type: 'CLOSE_WINDOW',
                     windowId: 'playlist'
@@ -106,7 +95,6 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
                     windowId: 'equalizer'
                 });
 
-                // Full volume, repeat on, start playing
                 webamp.store.dispatch({
                     type: 'SET_VOLUME',
                     volume: 100
@@ -121,7 +109,6 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
         });
     }
 
-    // ----- Close and clean up the player -----
     function close() {
         if (webamp) {
             webamp.dispose();
@@ -134,7 +121,6 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
         attribution.hidden = true;
     }
 
-    // ----- Toggle button click handler -----
     toggle.addEventListener('click', function (e) {
         e.preventDefault();
 
@@ -143,14 +129,12 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
 })();
 
 
-/* ==========================================================================
-   Hash-based page navigation
-   ========================================================================== */
+// Page Navigation
 
 (function () {
     var DEFAULT = 'about';
 
-    // ----- Element references -----
+    // Element references 
     var pages = Array.prototype.slice.call(
         document.querySelectorAll('.page[data-page]')
     );
@@ -165,7 +149,7 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
     var statusPageTitle = document.getElementById('status-page-title');
     var statusPageIcon = document.getElementById('status-page-icon');
 
-    // ----- Display titles for each page -----
+    // Display titles for each page 
     var titles = {
         about: 'About',
         publications: 'Publications',
@@ -174,7 +158,7 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
         contact: 'Contact'
     };
 
-    // ----- Show the page matching the current URL hash -----
+    // Show the page matching the current URL hash 
     function showPage() {
         var id = window.location.hash.slice(1);
 
@@ -184,7 +168,7 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
 
         if (!valid) id = DEFAULT;
 
-        // Show the selected page
+        // Show selected page
         pages.forEach(function (page) {
             var active = page.getAttribute('data-page') === id;
 
@@ -236,24 +220,20 @@ document.getElementById('copyright-year').textContent = new Date().getFullYear()
             statusPageIcon.src = titlebarIcon.src;
         }
 
-        // Reset content scroll position
+        // Reset scroll position
         if (windowContent) {
             windowContent.scrollTop = 0;
         }
     }
 
-    // Handle navigation and direct page refreshes
     window.addEventListener('hashchange', showPage);
     window.addEventListener('DOMContentLoaded', showPage);
 
-    // Initialise the correct page on load
     showPage();
 })();
 
 
-/* ==========================================================================
-   Status bar: back-to-top link
-   ========================================================================== */
+// Back-to-top link
 
 document.getElementById('status-back-to-top').addEventListener('click', function (event) {
     event.preventDefault();
@@ -265,11 +245,8 @@ document.getElementById('status-back-to-top').addEventListener('click', function
 });
 
 
-/* ==========================================================================
-   Mobile text fitting
-   ========================================================================== */
+// Mobile text re-sizing 
 
-// ----- Run all fitting routines -----
 function fitMobileText() {
     fitSubtitle();
     fitButtonText();
@@ -278,14 +255,13 @@ function fitMobileText() {
 window.addEventListener('load', fitMobileText);
 window.addEventListener('resize', fitMobileText);
 
-// ----- Shrink tab subtitles to fit their container (mobile only) -----
+// Shrink main subtitle 
 function fitSubtitle() {
     document.querySelectorAll('.main_tab .subtitle').forEach(subtitle => {
         const container = subtitle.parentElement;
         const maxSize = 14;
         const minSize = 8;
 
-        // Restore default sizing on wider screens
         if (window.innerWidth > 700) {
             subtitle.style.fontSize = '';
             return;
@@ -306,14 +282,13 @@ function fitSubtitle() {
     });
 }
 
-// ----- Shrink nav button labels until none overflow (mobile only) -----
+// Shrink navigation labels to fit buttons 
 function fitButtonText() {
     const buttons = document.querySelectorAll('.nav_tab a');
 
     const maxSize = 11;
     const minSize = 8;
 
-    // Restore default sizing on wider screens
     if (window.innerWidth > 700) {
         buttons.forEach(button => button.style.fontSize = '');
         return;
