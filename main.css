@@ -576,6 +576,10 @@ input[type="reset"].default:not(:disabled):active {
         margin: 0;
         transform: translateX(-50%);
     }
+	
+	.main_tab::before {
+		height: 192px;
+	}
 
     .window-titlebar {
         min-height: 1.6em;
