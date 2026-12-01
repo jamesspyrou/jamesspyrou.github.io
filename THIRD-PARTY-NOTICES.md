@@ -94,11 +94,3 @@ The following files are excluded from proprietary copyright claims and remain go
 	Licence: GNU General Public License v2.0 (GPL-2.0). https://github.com/nestoris/Win98SE/blob/main/LICENSE  
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
-----------------------------------------------------------------------
-10. /files/clouds.jpg  
-	Windows 9x Clouds Background Image Remake  
-	Author: BrianMatte  
-	Source: https://www.deviantart.com/brianmatte/art/Windows-9x-Clouds-Remake-196472594  
-	Original author's blog: https://brianmatte.blogspot.com/2011/02/windows-9x-clouds-remake.html  
-	License: Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 (CC BY-NC-ND 3.0). https://creativecommons.org/licenses/by-nc-nd/3.0/  
-	Description: An original recreation of the Windows 9x "Clouds" desktop wallpaper, created from scratch using Microsoft's original wallpaper as a visual reference. The image is reproduced under the terms of the above license.  
