@@ -325,7 +325,7 @@ input[type="reset"].default:not(:disabled):active {
             rgba(255, 255, 255, 0.7) 75%,
             #ffffff 100%
         ),
-        url("files/bg2.jpg") center / cover no-repeat;
+        url("files/bg.jpg") center / cover no-repeat;
 }
 
 .main_tab > * {
