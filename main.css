@@ -261,7 +261,7 @@ input[type="reset"].default:not(:disabled):active {
     line-height: normal;
     text-decoration: none !important;
     white-space: nowrap;
-    cursor: default;
+    cursor: pointer;
 }
 
 .nav_link:active,
