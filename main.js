@@ -29,9 +29,14 @@ async function openNotepad(file) {
         const content = await response.text();
 
         notepadTitle.textContent = file.split('/').pop() + ' - Notepad';
-        notepadContent.innerHTML = content.replace(
+        notepadContent.innerHTML = content
+		.replace(
 			/\[([^\]]+)\]\(([^)]+)\)/g,
 			'<a href="$2" data-notepad="$2">$1</a>'
+		);
+		.replace(
+			/(?<!href=")(https?:\/\/[^\s<]+)/g,
+			'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
 		);
 
         notepadWindow.hidden = false;
