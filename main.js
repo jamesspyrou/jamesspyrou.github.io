@@ -17,7 +17,6 @@ let startPointerY = 0;
 let startWindowX = 0;
 let startWindowY = 0;
 
-
 async function openNotepad(file) {
     try {
         const response = await fetch(file);
@@ -38,6 +37,9 @@ async function openNotepad(file) {
 			/(?<!href=")(https?:\/\/[^\s<]+)/g,
 			'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
 		);
+
+		document.querySelector('.notepad-body').scrollTop = 0;
+		document.querySelector('.notepad-body').scrollLeft = 0;
 
         notepadWindow.hidden = false;
         centreNotepad();
@@ -92,6 +94,9 @@ function centreNotepad() {
     notepadWindow.style.left = `${centreX}px`;
     notepadWindow.style.top = `${centreY}px`;
     notepadWindow.style.transform = 'translate(-50%, -50%)';
+	
+	document.querySelector('.notepad-body').scrollTop = 0;
+	document.querySelector('.notepad-body').scrollLeft = 0;
 }
 
 notepadTitlebar.addEventListener('pointerdown', event => {

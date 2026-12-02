@@ -26,13 +26,13 @@ The following files are excluded from proprietary copyright claims and remain go
 2. Country Flag Icons  
 `/files/au.png`  
 `/files/ee.png`  
-   Project: FAMFAMFAM Flag Icons (https://github.com/markjames/famfamfam-flag-icons)  
+   Project: FAMFAMFAM Flag Icons https://github.com/markjames/famfamfam-flag-icons  
    Creator: Mark James  
    Status: Public domain ("free for any use, attribution appreciated but not required").  
 
 ----------------------------------------------------------------------
 3. `/files/webamp.bundle.min.js`  
-   Project: Webamp (https://github.com/captbaritone/webamp)   
+   Project: Webamp https://github.com/captbaritone/webamp    
    Copyright © 2015 Jordan Eldredge, with bundled sub-dependencies including 'classnames' Copyright © 2017 Jed Watson.  
    License: MIT License. https://raw.githubusercontent.com/captbaritone/webamp/refs/heads/master/LICENSE.txt  
 
@@ -77,7 +77,7 @@ The following files are excluded from proprietary copyright claims and remain go
 ----------------------------------------------------------------------
 8. Windows Icons  
 	Source: https://windowsicons.alexmeub.com/  
-	Gallery curator: Alex Meub (https://alexmeub.com/)  
+	Gallery curator: Alex Meub https://alexmeub.com/  
 	Original source: Microsoft Windows 98 OS icons.  
 	Files used:  
     `/files/certificate-1.png`  
@@ -90,7 +90,7 @@ The following files are excluded from proprietary copyright claims and remain go
 
 ----------------------------------------------------------------------
 9. `/files/go-top.png`  
-	Source: Win98SE (https://github.com/nestoris/Win98SE)  
+	Source: Win98SE https://github.com/nestoris/Win98SE  
 	Author: Evgeny Dobromilsky ("nestoris")  
 	Licence: GNU General Public License v2.0 (GPL-2.0). https://github.com/nestoris/Win98SE/blob/main/LICENSE  
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
