@@ -1,6 +1,116 @@
 // Get copyright year
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
+// Notepad
+const notepadWindow = document.getElementById('notepad-window');
+const notepadTitlebar = document.getElementById('notepad-titlebar');
+const notepadContainer = document.getElementById('form_container');
+const notepadTitle = document.getElementById('notepad-title');
+const notepadContent = document.getElementById('notepad-content');
+const notepadClose = document.getElementById('notepad-close');
+
+const isMobile = window.matchMedia('(max-width: 700px)');
+
+let isDragging = false;
+let startPointerX = 0;
+let startPointerY = 0;
+let startWindowX = 0;
+let startWindowY = 0;
+
+
+async function openNotepad(file) {
+    try {
+        const response = await fetch(file);
+
+        if (!response.ok) {
+            throw new Error('Unable to load file: ' + file);
+        }
+
+        const content = await response.text();
+
+        notepadTitle.textContent = file.split('/').pop() + ' - Notepad';
+        notepadContent.textContent = content;
+
+        notepadWindow.hidden = false;
+        centreNotepad();
+
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+document.querySelectorAll('[data-notepad]').forEach(link => {
+    link.addEventListener('click', event => {
+        if (isMobile.matches) return;
+
+        event.preventDefault();
+
+        const file = link.dataset.notepad;
+        const filename = file.split('/').pop();
+
+        const currentFile = notepadTitle.textContent.replace(' - Notepad', '');
+        if (!notepadWindow.hidden && filename === currentFile) {
+            notepadWindow.hidden = true;
+            return;
+        }
+        openNotepad(file);
+    });
+});
+
+notepadClose.addEventListener('click', () => {
+    notepadWindow.hidden = true;
+});
+
+function centreNotepad() {
+    const rect = notepadContainer.getBoundingClientRect();
+
+    const visibleTop = Math.max(0, rect.top);
+    const visibleBottom = Math.min(window.innerHeight, rect.bottom);
+
+    const centreX = window.scrollX + rect.left + rect.width / 2;
+    const centreY = window.scrollY + (visibleTop + visibleBottom) / 2;
+
+    notepadWindow.style.left = `${centreX}px`;
+    notepadWindow.style.top = `${centreY}px`;
+    notepadWindow.style.transform = 'translate(-50%, -50%)';
+}
+
+notepadTitlebar.addEventListener('pointerdown', event => {
+
+    if (event.target.closest('.title-bar-controls')) return;
+
+    if (event.button !== 0) return;
+
+    isDragging = true;
+
+    const style = getComputedStyle(notepadWindow);
+
+    startWindowX = parseFloat(style.left);
+    startWindowY = parseFloat(style.top);
+
+    startPointerX = event.clientX;
+    startPointerY = event.clientY;
+
+    notepadTitlebar.setPointerCapture(event.pointerId);
+
+    event.preventDefault();
+});
+
+notepadTitlebar.addEventListener('pointermove', event => {
+    if (!isDragging) return;
+
+    const dx = event.clientX - startPointerX;
+    const dy = event.clientY - startPointerY;
+
+    notepadWindow.style.left = `${startWindowX + dx}px`;
+    notepadWindow.style.top = `${startWindowY + dy}px`;
+});
+
+function stopDragging() {
+    isDragging = false;
+}
+notepadTitlebar.addEventListener('pointerup', stopDragging);
+notepadTitlebar.addEventListener('pointercancel', stopDragging);
 
 // Webamp 
 

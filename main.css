@@ -10,6 +10,8 @@
     --window-frame: #0a0a0a;
     --dialog-blue: #000080;
     --dialog-blue-light: #1084d0;
+	--dialog-gray: #808080;
+	--dialog-gray-light: #b5b5b5;
     --border-raised-outer:
         inset -1px -1px var(--window-frame),
         inset 1px 1px var(--button-highlight);
@@ -96,6 +98,7 @@ img.photo {
 }
 
 #form_container {
+    position: relative;
     display: flex;
     flex-direction: column;
     width: 54em;
@@ -428,6 +431,129 @@ input[type="reset"].default:not(:disabled):active {
     display: inline;
 }
 
+#music-attribution-link {
+    color: #555555;
+}
+
+#notepad-window {
+    position: absolute;
+    z-index: 4 !important;
+    width: 600px;
+    height: 450px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 32px);
+	transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+	padding: 3px;
+	box-sizing: border-box;
+	box-shadow: var(--border-window-outer), var(--border-window-inner);
+	background: var(--surface);
+}
+
+#notepad-window[hidden] {
+    display: none;
+}
+
+#notepad-titlebar {
+    flex-shrink: 0;
+    cursor: move;
+    user-select: none;
+}
+
+#notepad-titlebar .title-bar-text {
+    min-width: 0;
+    overflow: hidden;
+}
+
+#notepad-titlebar .title-bar-text span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#notepad-titlebar .title-bar-controls {
+    flex-shrink: 0;
+}
+
+.notepad-menubar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 4px 7px;
+    background: #c0c0c0;
+    color: #000;
+    font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+    font-size: 11px;
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.notepad-body {
+    flex: 1;
+    min-height: 0;
+    margin: 2px;
+
+    overflow: auto;
+
+    background: #fff;
+    border: 1px solid;
+    border-color: #404040 #fff #fff #404040;
+}
+
+#notepad-content {
+    margin: 0;
+    padding: 5px;
+    color: #000;
+    background: #fff;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.3;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.notepad-scrollbar {
+	display: flex;
+	align-items: stretch;
+	width: 100%;
+	height: 17px;
+	margin: 0;
+	padding: 0;
+	flex-shrink: 0;
+}
+
+.notepad-scrollbar button {
+    display: flex;
+    flex: 0 0 17px;
+	align-items: center;
+    justify-content: center;
+    width: 17px;
+    min-width: 17px;
+    min-height: 17px;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    line-height: 1;
+    color: var(--gray-text);
+    background: var(--button-face);
+    box-shadow: var(--border-raised-outer), var(--border-raised-inner);
+    cursor: default;
+}
+
+.notepad-scrollbar button:disabled {
+    color: var(--dialog-gray);
+    text-shadow: 1px 1px var(--button-highlight);
+    cursor: default;
+}
+
+.notepad-scrollbar-track {
+    flex: 1 1 auto;
+    min-width: 0;
+    background: var(--button-face);
+}
+
 .status-bar {
     height: 20px;
 	position: relative;
@@ -557,8 +683,12 @@ input[type="reset"].default:not(:disabled):active {
     z-index: 6 !important;
 }
 
-@media (max-width: 700px) {
-    body {
+.mobile-notice {
+    display: none;
+} 
+
+@media (max-width: 700px) {	
+	body {
         padding: 0.5em 0 1em;
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
@@ -575,6 +705,10 @@ input[type="reset"].default:not(:disabled):active {
         min-height: 0;
         margin: 0;
         transform: translateX(-50%);
+    }
+	
+    .mobile-notice {
+        display: inline;
     }
 	
 	.main_tab::before {
