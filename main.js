@@ -33,7 +33,7 @@ async function openNotepad(file) {
 		.replace(
 			/\[([^\]]+)\]\(([^)]+)\)/g,
 			'<a href="$2" data-notepad="$2">$1</a>'
-		);
+		)
 		.replace(
 			/(?<!href=")(https?:\/\/[^\s<]+)/g,
 			'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
