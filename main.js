@@ -29,7 +29,10 @@ async function openNotepad(file) {
         const content = await response.text();
 
         notepadTitle.textContent = file.split('/').pop() + ' - Notepad';
-        notepadContent.textContent = content;
+        notepadContent.innerHTML = content.replace(
+			/\[([^\]]+)\]\(([^)]+)\)/g,
+			'<a href="$2" data-notepad="$2">$1</a>'
+		);
 
         notepadWindow.hidden = false;
         centreNotepad();
@@ -38,6 +41,17 @@ async function openNotepad(file) {
         console.error(error);
     }
 }
+
+notepadContent.addEventListener('click', event => {
+    const link = event.target.closest('a[data-notepad]');
+
+    if (!link) return;
+
+    event.preventDefault();
+
+    const file = new URL(link.dataset.notepad, window.location.href).pathname;
+    openNotepad(file);
+});
 
 document.querySelectorAll('[data-notepad]').forEach(link => {
     link.addEventListener('click', event => {
