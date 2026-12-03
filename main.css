@@ -700,11 +700,7 @@ input[type="reset"].default:not(:disabled):active {
 } 
 
 @media (max-width: 768px) {	
-	body {
-        height: auto;
-        min-height: 100vh;
-        overflow-y: auto;
-		padding: 0.5em 0 1em;
+	body {padding: 0.5em 0 1em;
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
 
@@ -716,10 +712,8 @@ input[type="reset"].default:not(:disabled):active {
         position: relative;
         left: 50%;
         width: calc(100% - 0.5em);
-        max-width: none;      
-		height: auto;
-        min-height: 30em;
-        overflow: visible;
+        max-width: none; 
+        min-height: 0;
         margin: 0;
         transform: translateX(-50%);
     }
@@ -766,10 +760,8 @@ input[type="reset"].default:not(:disabled):active {
     }
 
     .main_tab {
-        min-height: 20em;
         margin: 3px;
         padding: 0.7em 0.55em;
-        overflow: visible;
     }
 
     p {
