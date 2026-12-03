@@ -372,10 +372,19 @@ notepadTitlebar.addEventListener('pointercancel', stopDragging);
 document.getElementById('status-back-to-top').addEventListener('click', function (event) {
     event.preventDefault();
 
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
+    if (window.matchMedia('(max-width: 768px)').matches) {
+        // Mobile: scroll the document
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    } else {
+        // Desktop: scroll the internal window
+        document.getElementById('window-content').scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
 });
 
 
