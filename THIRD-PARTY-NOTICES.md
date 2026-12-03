@@ -96,7 +96,7 @@ The following files are excluded from proprietary copyright claims and remain go
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
 ----------------------------------------------------------------------
-### SerpApi  
+`SerpApi`  
 https://serpapi.com/  
 This website uses the SerpApi Google Scholar Author API to retrieve citation metrics and publication data displayed on this website.  
 SerpApi is a third-party service operated by SerpApi, LLC. Use of the service is subject to the SerpApi Terms of Service. See https://serpapi.com/legal   
