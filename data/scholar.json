@@ -1,0 +1,308 @@
+{
+  "search_metadata": {
+    "id": "6b11653a1aef704d1ca7a9d6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/gK90lqe3D6g2TKILBMEeCcgfP8X--R1ER9AZxR1Ezx8/6b11653a1aef704d1ca7a9d6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/gK90lqe3D6g2TKILBMEeCcgfP8X--R1ER9AZxR1Ezx8/6b11653a1aef704d1ca7a9d6.md",
+    "created_at": "2026-12-03 12:48:58 UTC",
+    "processed_at": "2026-12-03 12:48:58 UTC",
+    "google_scholar_author_url": "https://scholar.google.com/citations?user=GQLCniAAAAAJ&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/gK90lqe3D6g2TKILBMEeCcgfP8X--R1ER9AZxR1Ezx8/6b11653a1aef704d1ca7a9d6.html",
+    "total_time_taken": 2.8
+  },
+  "search_parameters": {
+    "engine": "google_scholar_author",
+    "author_id": "GQLCniAAAAAJ",
+    "hl": "en"
+  },
+  "author": {
+    "name": "James Spyrou",
+    "affiliations": "University of Tartu",
+    "email": "Verified email at ut.ee",
+    "website": "https://jamesspyrou.github.io/",
+    "interests": [
+      {
+        "title": "disease modelling",
+        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:disease_modelling",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adisease_modelling"
+      },
+      {
+        "title": "precision medicine",
+        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:precision_medicine",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aprecision_medicine"
+      },
+      {
+        "title": "nanomedicine",
+        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:nanomedicine",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Ananomedicine"
+      },
+      {
+        "title": "neuroscience",
+        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:neuroscience",
+        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aneuroscience"
+      }
+    ],
+    "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=GQLCniAAAAAJ&citpid=5"
+  },
+  "articles": [
+    {
+      "title": "Metabolism is a key regulator of induced pluripotent stem cell reprogramming",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:2osOgNQ5qMEC",
+      "citation_id": "GQLCniAAAAAJ:2osOgNQ5qMEC",
+      "authors": "J Spyrou, DK Gardner, AJ Harvey",
+      "publication": "Stem cells international 2019 (1), 7360121, 2019",
+      "cited_by": {
+        "value": 49,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17922884805275636700",
+        "serpapi_link": "https://serpapi.com/search.json?cites=17922884805275636700&engine=google_scholar&hl=en",
+        "cites_id": "17922884805275636700"
+      },
+      "year": "2019"
+    },
+    {
+      "title": "Metabolomic and transcriptional analyses reveal atmospheric oxygen during human induced pluripotent stem cell generation impairs metabolic reprogramming",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:d1gkVwhDpl0C",
+      "citation_id": "GQLCniAAAAAJ:d1gkVwhDpl0C",
+      "authors": "J Spyrou, DK Gardner, AJ Harvey",
+      "publication": "Stem Cells 37 (8), 1042-1056, 2019",
+      "cited_by": {
+        "value": 25,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16642565749586663427",
+        "serpapi_link": "https://serpapi.com/search.json?cites=16642565749586663427&engine=google_scholar&hl=en",
+        "cites_id": "16642565749586663427"
+      },
+      "year": "2019"
+    },
+    {
+      "title": "Antidepressant-like activity of a brain penetrant HCN channel inhibitor in mice",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:UeHWp8X0CEIC",
+      "citation_id": "GQLCniAAAAAJ:UeHWp8X0CEIC",
+      "authors": "P Pinares-Garcia, J Spyrou, CE McKenzie, IC Forster, MS Soh, ...",
+      "publication": "Frontiers in Pharmacology 14, 1159527, 2023",
+      "cited_by": {
+        "value": 20,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7501049408585635201",
+        "serpapi_link": "https://serpapi.com/search.json?cites=7501049408585635201&engine=google_scholar&hl=en",
+        "cites_id": "7501049408585635201"
+      },
+      "year": "2023"
+    },
+    {
+      "title": "Slc35a2 mosaic knockout impacts cortical development, dendritic arborisation, and neuronal firing",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:Tyk-4Ss8FVUC",
+      "citation_id": "GQLCniAAAAAJ:Tyk-4Ss8FVUC",
+      "authors": "J Spyrou, KP Aung, H Vanyai, RJ Leventer, S Maljevic, PJ Lockhart, ...",
+      "publication": "Neurobiology of Disease 201, 106657, 2024",
+      "cited_by": {
+        "value": 18,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11753775812256749615",
+        "serpapi_link": "https://serpapi.com/search.json?cites=11753775812256749615&engine=google_scholar&hl=en",
+        "cites_id": "11753775812256749615"
+      },
+      "year": "2024"
+    },
+    {
+      "title": "Aberrant HCN4 channel expression: Impacts on neuronal excitability and implications for epilepsy pathogenesis",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:W7OEmFMy1HYC",
+      "citation_id": "GQLCniAAAAAJ:W7OEmFMy1HYC",
+      "authors": "J Spyrou, I Escobar, A Bordey, CA Reid",
+      "publication": "British Journal of Pharmacology 182 (23), 5693-5705, 2025",
+      "cited_by": {
+        "value": 4,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1346142500292308070",
+        "serpapi_link": "https://serpapi.com/search.json?cites=1346142500292308070&engine=google_scholar&hl=en",
+        "cites_id": "1346142500292308070"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Org 34167 rescues voltage dependence of mutant channels and normalizes hyperexcitability in HCN1 epilepsy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:Y0pCki6q_DkC",
+      "citation_id": "GQLCniAAAAAJ:Y0pCki6q_DkC",
+      "authors": "LE Bleakley, CE McKenzie, KP Aung, MS Soh, J Spyrou, IC Forster, ...",
+      "publication": "Epilepsia 66 (12), 5082-5095, 2025",
+      "cited_by": {
+        "value": 3,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10117180325238355329",
+        "serpapi_link": "https://serpapi.com/search.json?cites=10117180325238355329&engine=google_scholar&hl=en",
+        "cites_id": "10117180325238355329"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Mild malformation of cortical development with oligodendroglial hyperplasia in epilepsy (MOGHE): genetics, mechanisms and precision therapy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:eQOLeE2rZwMC",
+      "citation_id": "GQLCniAAAAAJ:eQOLeE2rZwMC",
+      "authors": "J Spyrou, PJ Lockhart, S Maljevic, KB Howell, CA Reid",
+      "publication": "Acta Neuropathologica 152 (1), 14, 2026",
+      "cited_by": {
+        "value": 1,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14440261274090247134",
+        "serpapi_link": "https://serpapi.com/search.json?cites=14440261274090247134&engine=google_scholar&hl=en",
+        "cites_id": "14440261274090247134"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Collapse of feed-forward inhibition underpins hyperexcitability in GABAA gain-of-function epilepsy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:YsMSGLbcyi4C",
+      "citation_id": "GQLCniAAAAAJ:YsMSGLbcyi4C",
+      "authors": "CE McKenzie, KP Aung, AB Dos Santos, M Mao, J Spyrou, A Bryson, ...",
+      "publication": "Brain, awag119, 2026",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Malformations of cortical development: disease modelling, mechanisms and precision medicine",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:WF5omc3nYNoC",
+      "citation_id": "GQLCniAAAAAJ:WF5omc3nYNoC",
+      "authors": "J Spyrou",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Slc35a2 mosaic knockout impacts cortical development, dendritic arborisation, and neuronal firing in the developing brain",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:zYLM7Y9cAGgC",
+      "citation_id": "GQLCniAAAAAJ:zYLM7Y9cAGgC",
+      "authors": "J Spyrou, KP Aung, H Vanyai, RJ Leventer, S Maljevic, PJ Lockhart, ...",
+      "publication": "bioRxiv, 2024.02. 18.580216, 2024",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2024"
+    },
+    {
+      "title": "A precision medicine approach for HCN1 Developmental and Epileptic Encephalopathy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:IjCSPb-OGe4C",
+      "citation_id": "GQLCniAAAAAJ:IjCSPb-OGe4C",
+      "authors": "LE Bleakley, CE McKenzie, D Zhao, MS Soh, J Spyrou, IC Forster, BV Bui, ...",
+      "publication": "bioRxiv, 2024.01. 09.574555, 2024",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2024"
+    },
+    {
+      "title": "Metabolic and transcriptomic analyses reveal regulation of human induced pluripotent stem cell physiology by oxygen during reprogramming and in culture",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:ufrVoPGSRksC",
+      "citation_id": "GQLCniAAAAAJ:ufrVoPGSRksC",
+      "authors": "J Spyrou",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2018"
+    }
+  ],
+  "cited_by": {
+    "table": [
+      {
+        "citations": {
+          "all": 120,
+          "since_2021": 96
+        }
+      },
+      {
+        "h_index": {
+          "all": 4,
+          "since_2021": 4
+        }
+      },
+      {
+        "i10_index": {
+          "all": 4,
+          "since_2021": 4
+        }
+      }
+    ],
+    "graph": [
+      {
+        "year": 2019,
+        "citations": 8
+      },
+      {
+        "year": 2020,
+        "citations": 16
+      },
+      {
+        "year": 2021,
+        "citations": 13
+      },
+      {
+        "year": 2022,
+        "citations": 12
+      },
+      {
+        "year": 2023,
+        "citations": 11
+      },
+      {
+        "year": 2024,
+        "citations": 15
+      },
+      {
+        "year": 2025,
+        "citations": 21
+      },
+      {
+        "year": 2026,
+        "citations": 24
+      }
+    ]
+  },
+  "public_access": {
+    "link": "https://scholar.google.com/citations?view_op=list_mandates&hl=en&user=GQLCniAAAAAJ",
+    "available": 8,
+    "not_available": 0
+  },
+  "co_authors": [
+    {
+      "name": "Christopher Reid",
+      "link": "https://scholar.google.com/citations?user=KI4B2qIAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=KI4B2qIAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "KI4B2qIAAAAJ",
+      "affiliations": "Florey Institute of Neuroscience and Mental Health",
+      "email": "Verified email at unimelb.edu.au",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=KI4B2qIAAAAJ&citpid=2"
+    },
+    {
+      "name": "Alexandra Harvey",
+      "link": "https://scholar.google.com/citations?user=HeoTMx8AAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=HeoTMx8AAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "HeoTMx8AAAAJ",
+      "affiliations": "Melbourne IVF & University of Melbourne",
+      "email": "Verified email at unimelb.edu.au",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=HeoTMx8AAAAJ&citpid=3"
+    },
+    {
+      "name": "David K Gardner, AM, FAA",
+      "link": "https://scholar.google.com/citations?user=vNj-urYAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=vNj-urYAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "vNj-urYAAAAJ",
+      "affiliations": "Distinguished Professor, School of BioSciences, University of Melbourne",
+      "email": "Verified email at unimelb.edu.au",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=vNj-urYAAAAJ&citpid=3"
+    },
+    {
+      "name": "Ian Forster",
+      "link": "https://scholar.google.com/citations?user=7bxOIxUAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=7bxOIxUAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "7bxOIxUAAAAJ",
+      "affiliations": "Florey Institute of Neuroscience and Mental Health",
+      "email": "Verified email at florey.edu.au",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=7bxOIxUAAAAJ&citpid=1"
+    },
+    {
+      "name": "Paulo Pinares-Garcia",
+      "link": "https://scholar.google.com/citations?user=bIb1LmgAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=bIb1LmgAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "bIb1LmgAAAAJ",
+      "affiliations": "Research officer, Florey Institute of Neuroscience and Mental Health",
+      "email": "Verified email at florey.edu.au",
+      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
+    }
+  ]
+}
