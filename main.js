@@ -136,6 +136,99 @@ function stopDragging() {
 notepadTitlebar.addEventListener('pointerup', stopDragging);
 notepadTitlebar.addEventListener('pointercancel', stopDragging);
 
+//Google Scholar
+fetch('/data/scholar.json')
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Unable to load Scholar data');
+        }
+        return response.json();
+    })
+    .then(data => {
+
+        const table = data.cited_by.table;
+        const graph = data.cited_by.graph;
+
+        // Citation metrics
+
+        document.getElementById('citations-all').textContent =
+            table[0].citations.all;
+
+        document.getElementById('citations-recent').textContent =
+            table[0].citations.since_2021;
+
+        document.getElementById('hindex-all').textContent =
+            table[1].h_index.all;
+
+        document.getElementById('hindex-recent').textContent =
+            table[1].h_index.since_2021;
+
+        document.getElementById('i10-all').textContent =
+            table[2].i10_index.all;
+
+        document.getElementById('i10-recent').textContent =
+            table[2].i10_index.since_2021;
+
+
+        // Citation graph
+
+        const bars = document.getElementById('scholar-bars');
+        const xAxis = document.getElementById('scholar-x-axis');
+        const yAxis = document.getElementById('scholar-y-axis');
+
+        const max = Math.max(
+            ...graph.map(item => item.citations),
+            1
+        );
+
+        const scale = Math.ceil(max / 2) * 2;
+
+        // Y-axis labels
+
+        [scale, scale / 2, 0].forEach(value => {
+
+            const label = document.createElement('span');
+
+            label.textContent = value;
+
+            yAxis.appendChild(label);
+
+        });
+
+
+        // Annual citation bars
+
+        graph.forEach(item => {
+
+            const year = document.createElement('div');
+            year.className = 'scholar-year';
+
+            const bar = document.createElement('div');
+            bar.className = 'scholar-bar';
+
+            bar.style.height =
+                `${(item.citations / scale) * 100}%`;
+
+            bar.title =
+                `${item.year}: ${item.citations} citations`;
+
+            const label = document.createElement('span');
+            label.className = 'scholar-year-label';
+            label.textContent = item.year;
+
+            year.appendChild(bar);
+
+            bars.appendChild(year);
+
+            xAxis.appendChild(label);
+
+        });
+		document.getElementById('scholar-cited-by').style.display = 'block';
+    })
+    .catch(error => {
+        console.error('Google Scholar:', error);
+    });
+
 // Webamp 
 
 (function () {

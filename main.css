@@ -412,6 +412,124 @@ input[type="reset"].default:not(:disabled):active {
     line-height: 1.45;
 }
 
+#scholar-cited-by {
+    display: none;
+    width: 100%;
+    max-width: 350px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#scholar-cited-by a {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 12px;
+	text-align: center;
+	color: #000000;
+	text-decoration: none;
+    font-family: "Times New Roman", serif;
+}
+
+.scholar-metrics {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    text-align: right;
+}
+
+.scholar-metrics th {
+    font-weight: normal;
+    color: #777;
+    padding: 4px 8px;
+}
+
+.scholar-metrics td {
+    padding: 5px 8px;
+    white-space: nowrap;
+}
+
+.scholar-metrics th:first-child,
+.scholar-metrics td:first-child {
+    text-align: left;
+}
+
+.scholar-metrics th:first-child {
+    width: 45%;
+}
+
+.scholar-metrics td:first-child {
+    color: #555;
+}
+
+#scholar-chart {
+    display: flex;
+    height: 145px;
+    margin-top: 20px;
+    gap: 8px;
+}
+
+#scholar-y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    color: #777;
+    font-size: 11px;
+    text-align: right;
+    min-width: 20px;
+}
+
+#scholar-graph {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#scholar-bars {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.scholar-year {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.scholar-bar {
+    width: 100%;
+    max-width: 24px;
+    background: #c6d9f1;
+    min-height: 0;
+}
+
+#scholar-x-axis {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    padding-top: 5px;
+}
+
+.scholar-year-label {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    font-size: 10px;
+    color: #777;
+}
+
 #year {
 	margin-top: auto;
     flex-shrink: 0;
