@@ -305,6 +305,17 @@ input[type="reset"].default:not(:disabled):active {
         var(--border-sunken-inner);
 }
 
+.main_tab_wrapper {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    min-width: 0;
+    margin: 2px;
+    background: var(--document-white);
+    border: 1px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+}
+
 .main_tab {
     position: relative;    
 	display: flex;
@@ -315,11 +326,14 @@ input[type="reset"].default:not(:disabled):active {
     overflow-y: auto;
     overflow-x: hidden;
     scrollbar-color: #c0c0c0 #eeeeee;
-    margin: 2px;
+    margin: 0;
     padding: 1em 1.75em;
-    background: var(--document-white);
-    border: 1px solid;
-    border-color: #808080 #ffffff #ffffff #808080;
+    border: none;
+	scrollbar-width: none;
+}
+
+.main_tab::-webkit-scrollbar {
+    display: none;
 }
 
 .main_tab::before {
@@ -347,6 +361,52 @@ input[type="reset"].default:not(:disabled):active {
     z-index: 1;
 }
 
+
+.scrollbar {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex: 0 0 17px;
+    min-height: 0;
+}
+
+.scrollbar button {
+    display: flex;
+    flex: 0 0 17px;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    min-width: 17px;
+    min-height: 17px;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    line-height: 1;
+    color: var(--text);
+    background: var(--button-face);
+    box-shadow: var(--border-raised-outer), var(--border-raised-inner);
+    cursor: default;
+}
+
+.scrollbar-track {
+    position: relative;
+    flex: 1 1 auto;
+    min-height: 0;
+    background: var(--button-face);
+}
+
+.scrollbar-thumb {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: var(--button-face);
+    box-shadow: var(--border-raised-outer), var(--border-raised-inner);
+    cursor: default;
+    touch-action: none;
+    user-select: none;
+}
 
 .js .page {
     display: none;
@@ -619,16 +679,34 @@ input[type="reset"].default:not(:disabled):active {
     user-select: none;
 }
 
-.notepad-body {
-    flex: 1;
+.notepad-body-wrapper {
+    display: flex;
+    flex: 1 1 auto;
     min-height: 0;
+    min-width: 0;
     margin: 2px;
-
-    overflow: auto;
-
     background: #fff;
     border: 1px solid;
     border-color: #404040 #fff #fff #404040;
+}
+
+.notepad-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    background: #fff;
+}
+
+.notepad-body::-webkit-scrollbar {
+    display: none;
+}
+
+.notepad-vertical-scrollbar {
+    flex: 0 0 17px;
+    margin: 0;
 }
 
 #notepad-content {
@@ -682,6 +760,32 @@ input[type="reset"].default:not(:disabled):active {
     flex: 1 1 auto;
     min-width: 0;
     background: var(--button-face);
+}
+
+.notepad-scrollbar-corner {
+    position: relative;
+    flex: 0 0 17px;
+    width: 17px;
+    height: 17px;
+    background: var(--button-face);
+}
+
+.notepad-scrollbar-corner::after {
+    content: "";
+    position: absolute;
+    inset: -1px 1px 1px -1px;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 2px,
+            #808080 2px,
+            #808080 3px,
+            #ffffff 3px,
+            #ffffff 4px
+        );
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    pointer-events: none;
 }
 
 .status-bar {

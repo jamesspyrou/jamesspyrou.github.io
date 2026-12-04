@@ -1,6 +1,145 @@
 // Get copyright year
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
+// Scrollbars
+function initialiseScrollbar(content, scrollbar) {
+    const track = scrollbar.querySelector('.scrollbar-track');
+    const thumb = scrollbar.querySelector('.scrollbar-thumb');
+    const scrollUp = scrollbar.querySelector('button[aria-label="Scroll up"]');
+    const scrollDown = scrollbar.querySelector('button[aria-label="Scroll down"]');
+
+    let isDragging = false;
+    let dragStartY = 0;
+    let dragStartTop = 0;
+
+    function updateScrollbar() {
+        const scrollHeight = content.scrollHeight;
+        const clientHeight = content.clientHeight;
+        const trackHeight = track.clientHeight;
+
+        const hasOverflow = scrollHeight > clientHeight;
+
+        scrollbar.style.display = hasOverflow ? 'flex' : 'none';
+
+        if (!hasOverflow || trackHeight <= 0) return;
+
+        const thumbHeight = Math.min(
+            trackHeight,
+            Math.max(17, trackHeight * (clientHeight / scrollHeight))
+        );
+
+        const maxThumbPosition = trackHeight - thumbHeight;
+        const maxScroll = scrollHeight - clientHeight;
+
+        const scrollRatio = maxScroll > 0
+            ? content.scrollTop / maxScroll
+            : 0;
+
+        thumb.style.height = `${thumbHeight}px`;
+        thumb.style.top = `${scrollRatio * maxThumbPosition}px`;
+
+        scrollUp.disabled = content.scrollTop <= 0;
+        scrollDown.disabled = content.scrollTop >= maxScroll - 1;
+    }
+
+    content.addEventListener('scroll', updateScrollbar);
+
+    scrollUp.addEventListener('click', () => {
+        content.scrollBy({ top: -40, behavior: 'smooth' });
+    });
+
+    scrollDown.addEventListener('click', () => {
+        content.scrollBy({ top: 40, behavior: 'smooth' });
+    });
+
+    track.addEventListener('click', event => {
+        if (event.target === thumb) return;
+
+        const rect = track.getBoundingClientRect();
+        const clickPosition = event.clientY - rect.top;
+        const thumbHeight = thumb.offsetHeight;
+        const maxThumbPosition = track.clientHeight - thumbHeight;
+
+        if (maxThumbPosition <= 0) return;
+
+        const targetPosition = clickPosition - thumbHeight / 2;
+        const ratio = Math.max(0, Math.min(1, targetPosition / maxThumbPosition));
+
+        content.scrollTo({
+            top: ratio * (content.scrollHeight - content.clientHeight),
+            behavior: 'smooth'
+        });
+    });
+
+    thumb.addEventListener('pointerdown', event => {
+        event.preventDefault();
+
+        isDragging = true;
+        dragStartY = event.clientY;
+        dragStartTop = thumb.offsetTop;
+
+        thumb.setPointerCapture(event.pointerId);
+    });
+
+    thumb.addEventListener('pointermove', event => {
+        if (!isDragging) return;
+
+        const maxThumbPosition = track.clientHeight - thumb.offsetHeight;
+
+        if (maxThumbPosition <= 0) return;
+
+        const newPosition = Math.max(
+            0,
+            Math.min(
+                maxThumbPosition,
+                dragStartTop + event.clientY - dragStartY
+            )
+        );
+
+        const ratio = newPosition / maxThumbPosition;
+
+        content.scrollTop = ratio * (
+            content.scrollHeight - content.clientHeight
+        );
+    });
+
+    function stopDragging() {
+        isDragging = false;
+    }
+
+    thumb.addEventListener('pointerup', stopDragging);
+    thumb.addEventListener('pointercancel', stopDragging);
+
+    const resizeObserver = new ResizeObserver(updateScrollbar);
+    resizeObserver.observe(content);
+    resizeObserver.observe(track);
+
+    const mutationObserver = new MutationObserver(updateScrollbar);
+    mutationObserver.observe(content, {
+        childList: true,
+        subtree: true,
+        characterData: true
+    });
+
+    updateScrollbar();
+
+    return updateScrollbar;
+}
+
+
+// Main website scrollbar
+initialiseScrollbar(
+    document.getElementById('window-content'),
+    document.querySelector('.scrollbar:not(.notepad-vertical-scrollbar)')
+);
+
+
+// Notepad scrollbar
+const updateNotepadScrollbar = initialiseScrollbar(
+    document.querySelector('.notepad-body'),
+    document.querySelector('.notepad-vertical-scrollbar')
+);
+
 // Notepad
 const notepadWindow = document.getElementById('notepad-window');
 const notepadTitlebar = document.getElementById('notepad-titlebar');
@@ -40,7 +179,9 @@ async function openNotepad(file) {
 
 		document.querySelector('.notepad-body').scrollTop = 0;
 		document.querySelector('.notepad-body').scrollLeft = 0;
-
+		
+		updateNotepadScrollbar();
+		
         notepadWindow.hidden = false;
         centreNotepad();
 
