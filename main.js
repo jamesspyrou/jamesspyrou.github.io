@@ -1,12 +1,17 @@
 // Get copyright year
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
+
 // Scrollbars
 function initialiseScrollbar(content, scrollbar) {
+    if (!content || !scrollbar) return () => {};
+
     const track = scrollbar.querySelector('.scrollbar-track');
     const thumb = scrollbar.querySelector('.scrollbar-thumb');
     const scrollUp = scrollbar.querySelector('button[aria-label="Scroll up"]');
     const scrollDown = scrollbar.querySelector('button[aria-label="Scroll down"]');
+
+    if (!track || !thumb || !scrollUp || !scrollDown) return () => {};
 
     let isDragging = false;
     let dragStartY = 0;
@@ -17,42 +22,58 @@ function initialiseScrollbar(content, scrollbar) {
         const clientHeight = content.clientHeight;
         const trackHeight = track.clientHeight;
 
-        const hasOverflow = scrollHeight > clientHeight;
+        const hasOverflow = scrollHeight > clientHeight + 1;
+        const maxScroll = Math.max(0, scrollHeight - clientHeight);
 
-        scrollbar.style.display = hasOverflow ? 'flex' : 'none';
+        // Update disabled appearance.
+        scrollbar.classList.toggle('disabled', !hasOverflow);
 
-        if (!hasOverflow || trackHeight <= 0) return;
+        scrollUp.disabled = !hasOverflow || content.scrollTop <= 0;
+        scrollDown.disabled = !hasOverflow || content.scrollTop >= maxScroll - 1;
 
+        // Hide thumb when there is nothing to scroll.
+        if (!hasOverflow || trackHeight <= 0) {
+            thumb.style.display = 'none';
+            thumb.style.height = '0px';
+            thumb.style.top = '0px';
+            isDragging = false;
+            return;
+        }
+
+        thumb.style.display = 'block';
+
+        // Calculate thumb size.
         const thumbHeight = Math.min(
             trackHeight,
             Math.max(17, trackHeight * (clientHeight / scrollHeight))
         );
 
         const maxThumbPosition = trackHeight - thumbHeight;
-        const maxScroll = scrollHeight - clientHeight;
-
-        const scrollRatio = maxScroll > 0
-            ? content.scrollTop / maxScroll
-            : 0;
+        const scrollRatio = content.scrollTop / maxScroll;
 
         thumb.style.height = `${thumbHeight}px`;
         thumb.style.top = `${scrollRatio * maxThumbPosition}px`;
-
-        scrollUp.disabled = content.scrollTop <= 0;
-        scrollDown.disabled = content.scrollTop >= maxScroll - 1;
     }
 
+    // Content scrolling.
     content.addEventListener('scroll', updateScrollbar);
 
+    // Arrow buttons.
     scrollUp.addEventListener('click', () => {
+        if (scrollbar.classList.contains('disabled')) return;
+
         content.scrollBy({ top: -40, behavior: 'smooth' });
     });
 
     scrollDown.addEventListener('click', () => {
+        if (scrollbar.classList.contains('disabled')) return;
+
         content.scrollBy({ top: 40, behavior: 'smooth' });
     });
 
+    // Track clicking.
     track.addEventListener('click', event => {
+        if (scrollbar.classList.contains('disabled')) return;
         if (event.target === thumb) return;
 
         const rect = track.getBoundingClientRect();
@@ -71,7 +92,11 @@ function initialiseScrollbar(content, scrollbar) {
         });
     });
 
+    // Thumb dragging.
     thumb.addEventListener('pointerdown', event => {
+        if (scrollbar.classList.contains('disabled')) return;
+        if (event.button !== 0) return;
+
         event.preventDefault();
 
         isDragging = true;
@@ -85,7 +110,6 @@ function initialiseScrollbar(content, scrollbar) {
         if (!isDragging) return;
 
         const maxThumbPosition = track.clientHeight - thumb.offsetHeight;
-
         if (maxThumbPosition <= 0) return;
 
         const newPosition = Math.max(
@@ -109,32 +133,43 @@ function initialiseScrollbar(content, scrollbar) {
 
     thumb.addEventListener('pointerup', stopDragging);
     thumb.addEventListener('pointercancel', stopDragging);
+    thumb.addEventListener('lostpointercapture', stopDragging);
 
+    // Observe content and container size changes.
     const resizeObserver = new ResizeObserver(updateScrollbar);
     resizeObserver.observe(content);
     resizeObserver.observe(track);
 
+    // Observe dynamically loaded or replaced content.
     const mutationObserver = new MutationObserver(updateScrollbar);
     mutationObserver.observe(content, {
         childList: true,
         subtree: true,
-        characterData: true
+        characterData: true,
+        attributes: true
     });
 
+    // Update when images and other resources load.
+    content.addEventListener('load', updateScrollbar, true);
+
+    // Update after viewport resizing.
+    window.addEventListener('resize', updateScrollbar);
+
+    // Initial calculation.
     updateScrollbar();
 
     return updateScrollbar;
 }
 
 
-// Main website scrollbar
-initialiseScrollbar(
+	// Main website scrollbar
+const updateMainScrollbar = initialiseScrollbar(
     document.getElementById('window-content'),
-    document.querySelector('.scrollbar:not(.notepad-vertical-scrollbar)')
+    document.querySelector('.main_tab_wrapper > .scrollbar')
 );
 
 
-// Notepad scrollbar
+	// Notepad scrollbar
 const updateNotepadScrollbar = initialiseScrollbar(
     document.querySelector('.notepad-body'),
     document.querySelector('.notepad-vertical-scrollbar')
