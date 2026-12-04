@@ -967,6 +967,13 @@ input[type="reset"].default:not(:disabled):active {
     .main_tab {
         margin: 0px;
         padding: 0.7em 0.55em;
+		scrollbar-width: auto;
+        overflow-y: auto;
+    }
+	
+	.main_tab::-webkit-scrollbar {
+        display: initial;
+        width: auto;
     }
 
     .window-titlebar {
