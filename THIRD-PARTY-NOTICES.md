@@ -4,8 +4,8 @@ The following files are excluded from proprietary copyright claims and remain go
 
 ----------------------------------------------------------------------
 1. 	Project: 98.css  
-	Adapted code: Portions of the website's CSS relating to window borders, title bars and window buttons. 
-	Pixelated MS Sans Serif font files and window titlebar button icons:  
+	Adapted code: Portions of the website's CSS relating to window borders, title bars, status bars, and window buttons. 
+	Files used include Pixelated MS Sans Serif font files and window titlebar button icons:  
 	`/files/ms_sans_serif.woff`  
 	`/files/ms_sans_serif.woff2`  
 	`/files/ms_sans_serif_bold.woff`  
