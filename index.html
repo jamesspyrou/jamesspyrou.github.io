@@ -244,23 +244,27 @@
 				<span><u>H</u>elp</span>
 			</div>
 			<div class="notepad-body-wrapper">
-				<div class="notepad-body">
-					<pre id="notepad-content"></pre>
-				</div>
-				<div class="scrollbar notepad-vertical-scrollbar">
-					<button aria-label="Scroll up">▲</button>
-					<div class="scrollbar-track">
-						<div class="scrollbar-thumb"></div>
+				<div class="notepad-body-main">
+					<div class="notepad-body">
+						<pre id="notepad-content"></pre>
 					</div>
-					<button aria-label="Scroll down">▼</button>
+					<div class="scrollbar notepad-vertical-scrollbar">
+						<button aria-label="Scroll up">▲</button>
+						<div class="scrollbar-track">
+							<div class="scrollbar-thumb"></div>
+						</div>
+						<button aria-label="Scroll down">▼</button>
+					</div>
+				</div>
+				<div class="notepad-bottom">
+					<div class="notepad-scrollbar" aria-hidden="true">
+						<button disabled><span>◀</span>	</button>
+						<div class="notepad-scrollbar-track"></div>
+						<button disabled><span>▶</span>	</button>
+					</div>
+						<div class="notepad-scrollbar-corner"></div>
 				</div>
 			</div>
-				<div class="notepad-scrollbar" aria-hidden="true">
-					<button disabled><span>◀</span>	</button>
-					<div class="notepad-scrollbar-track"></div>
-					<button disabled><span>▶</span>	</button>
-					<div class="notepad-scrollbar-corner"></div>
-				</div>
 		</div>
 	</body>
 </html>
