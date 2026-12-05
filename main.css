@@ -636,7 +636,7 @@ input[type="reset"].default:not(:disabled):active {
     display: inline;
 }
 
-#music-attribution-link {
+.music-attribution-link {
     color: #555555;
 }
 
