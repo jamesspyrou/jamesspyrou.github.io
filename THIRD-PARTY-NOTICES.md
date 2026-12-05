@@ -23,9 +23,9 @@ The following files are excluded from proprietary copyright claims and remain go
 	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.``` 
 
 ----------------------------------------------------------------------
-2. Country Flag Icons  
-`/files/au.png`  
-`/files/ee.png`  
+2.  Country Flag Icons  
+	`/files/au.png`  
+	`/files/ee.png`  
    Project: FAMFAMFAM Flag Icons https://github.com/markjames/famfamfam-flag-icons  
    Creator: Mark James  
    Status: Public domain ("free for any use, attribution appreciated but not required").  
@@ -75,7 +75,7 @@ The following files are excluded from proprietary copyright claims and remain go
 	Modifications: None (unmodified original audio file).  
 
 ----------------------------------------------------------------------
-8. Windows Icons  
+8.  Windows Icons  
 	Source: https://windowsicons.alexmeub.com/  
 	Gallery curator: Alex Meub https://alexmeub.com/  
 	Original source: Microsoft Windows 98 OS icons.  
@@ -96,7 +96,20 @@ The following files are excluded from proprietary copyright claims and remain go
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
 ----------------------------------------------------------------------
-`SerpApi`  
+10. Website badges  
+	a) Made with Notepad++ badge  
+	`files/notepadpp.gif`   
+	Source: The 88x31 GIF Collection - Part 4.  https://cyber.dabamos.de/88x31/index4.html  
+	Notice: The Notepad++ name and logo are trademarks of their respective owners. The badge is reproduced for attribution of the text editor used in developing this website. Notepad++ was developed by Don Ho, and is free software distributed under the GNU General Public License (GPL), version 3 or later (GPL-3.0-or-later). See https://notepad-plus-plus.org/  
+	b) W3C CSS and HTML5 validation badges  
+	`files/valid-css-blue-v.svg`  
+	`files/valid-html5-blue-v.svg`  
+	Original source: https://www.w3.org/Icons/  
+	Organisation: World Wide Web Consortium (W3C).  
+	The HTML5 validation badge was adapted from the original W3C HTML 4.0 validation badge.  
+
+----------------------------------------------------------------------
+Other. `SerpApi`  
 https://serpapi.com/  
 This website uses the SerpApi Google Scholar Author API to retrieve citation metrics and publication data displayed on this website.  
 SerpApi is a third-party service operated by SerpApi, LLC. Use of the service is subject to the SerpApi Terms of Service. See https://serpapi.com/legal   
