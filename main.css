@@ -493,10 +493,13 @@ input[type="reset"].default:not(:disabled):active {
     padding-bottom: 2px;
 }
 
-#scholar-title {
+#scholar-title-block {
+	text-align: center;
+}
+
+#scholar-title-text {
     font-size: 14px;
     font-weight: bold;
-	text-align: center;
 	color: #000000;
 	text-decoration: none;
     font-family: "Times New Roman", serif;
