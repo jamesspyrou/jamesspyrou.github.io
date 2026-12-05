@@ -850,7 +850,9 @@ input[type="reset"].default:not(:disabled):active {
 
 .status-bar-field {
 	box-shadow: var(--border-status-field);
-	flex-grow: 1;
+    flex: 1 1 0;
+    min-width: max-content;
+    box-sizing: border-box;
 	padding: 2px 3px;
 	margin: 0;
 	font-family: Arial, sans-serif; 
@@ -927,6 +929,7 @@ input[type="reset"].default:not(:disabled):active {
 #status-page-title {
     position: relative;
     top: 1px;
+	padding-right: 16px;
 }
 
 #made-with-notepad,
