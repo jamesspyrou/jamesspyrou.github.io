@@ -860,6 +860,10 @@ input[type="reset"].default:not(:disabled):active {
 	font-size: 12px; 
 }
 
+.status-bar-field#made-with-notepad {
+	padding: 1px 1px 0;
+}
+
 .status-bar-field:first-child {
     flex: 1 1 60%;
 }
@@ -937,11 +941,18 @@ input[type="reset"].default:not(:disabled):active {
 #css-validator {
     display: inline-flex;
 }
-#made-with-notepad img,
+
 #html-validator img,
 #css-validator img {
 	display: block;
     height: 16px;
+    width: auto;
+    border: 0;
+}
+
+#made-with-notepad img { 
+	display: block;
+	height: 18px;
     width: auto;
     border: 0;
 }
