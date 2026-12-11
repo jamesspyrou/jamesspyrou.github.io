@@ -146,6 +146,7 @@ input[type="submit"]:not(:disabled):active,
 input[type="reset"]:not(:disabled):active {
 	box-shadow: var(--border-sunken-outer), var(--border-sunken-inner);
 	text-shadow: 1px 1px var(--text);
+    color: transparent;
 }
 
 button.default:not(:disabled):active,
@@ -209,11 +210,21 @@ input[type="reset"].default:not(:disabled):active {
 	background-position: bottom 3px left 4px;
 }
 
+.title-bar-controls button[aria-label="Minimize"]:active,
+.title-bar-controls button[aria-label].minimize:active {
+    background-position: bottom 2px left 5px;
+}
+
 .title-bar-controls button[aria-label="Maximize"],
 .title-bar-controls button[aria-label].maximize {
 	background-image: url("/files/maximize.svg");
 	background-repeat: no-repeat;
 	background-position: top 2px left 3px;
+}
+
+.title-bar-controls button[aria-label="Maximize"]:active,
+.title-bar-controls button[aria-label].maximize:active {
+    background-position: top 3px left 4px;
 }
 
 .title-bar-controls button[aria-label="Help"],
@@ -223,12 +234,23 @@ input[type="reset"].default:not(:disabled):active {
 	background-position: top 2px left 5px;
 }
 
+.title-bar-controls button[aria-label="Help"]:active,
+.title-bar-controls button[aria-label].help:active {
+    background-position: top 3px left 5px;
+}
+
+
 .title-bar-controls button[aria-label="Close"],
 .title-bar-controls button[aria-label].close {
 	margin-left: 2px;
 	background-image: url("/files/close.svg");
 	background-repeat: no-repeat;
 	background-position: top 3px left 4px;
+}
+
+.title-bar-controls button[aria-label="Close"]:active,
+.title-bar-controls button[aria-label].close:active {
+    background-position: top 4px left 5px;
 }
 
 .sidebar {
@@ -293,6 +315,8 @@ input[type="reset"].default:not(:disabled):active {
     box-shadow:
         var(--border-sunken-outer),
         var(--border-sunken-inner);
+	color: transparent !important;
+	text-shadow: 1px 1px var(--text);
 }
 
 .nav_link:hover,
@@ -302,10 +326,6 @@ input[type="reset"].default:not(:disabled):active {
 
 #webamp-toggle {
     color: transparent !important; 
-}
-
-#webamp-toggle.nav_link_active {
-	color: var(--text) !important;
 }
 
 #webamp-toggle[aria-pressed="true"] {
@@ -334,7 +354,6 @@ input[type="reset"].default:not(:disabled):active {
     min-height: 0;
     overflow-y: auto;
     overflow-x: hidden;
-    scrollbar-color: #c0c0c0 #eeeeee;
     margin: 0;
     padding: 1em 1.75em;
     border: none;
