@@ -1004,6 +1004,17 @@ body.error-page {
 	top: 1px;
 }
 
+#lofi-text { 
+	position: relative;
+	top: 1px;
+	color: blue;
+	text-decoration: none;
+}
+
+#lofi-text:hover { 
+	text-decoration: underline;
+}
+
 #status-current-page {
     white-space: nowrap;
 }
