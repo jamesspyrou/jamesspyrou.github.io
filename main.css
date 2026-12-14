@@ -1215,19 +1215,26 @@ body.error-page {
     }
 
 	.status-bar-field:first-child {
-		flex: 1 1 33%;
+		flex: 1 1 34%;
 	}
 	
 	.status-bar-field:nth-child(2) {
-	    flex: 2 1 6%;
-	}
+		flex: 2 1 20%;
+	}	
 
 	.status-bar-field:nth-child(3),
 	.status-bar-field:nth-child(4) {
 		flex: 2 1 6%;
-}
+	}
 
 	.status-bar-field:last-child {
-		flex: 1 1 36%;
+		flex: 1 1 34%;
 	}
+
+    #html-validator a,
+    #css-validator a, 
+	#html-validator img,
+    #css-validator img {
+        display: none;
+    }
 }
