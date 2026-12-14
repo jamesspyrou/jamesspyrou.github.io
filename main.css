@@ -949,21 +949,21 @@ body.error-page {
 }
 
 .status-bar-field:first-child {
-    flex: 1 1 60%;
+    flex: 1 1 45%;
 }
 
 .status-bar-field:nth-child(2) {
-	flex: 2 1 2.5%;
+	flex: 2 1 11%;
 }
 
 
 .status-bar-field:nth-child(3),
 .status-bar-field:nth-child(4) {
-    flex: 2 1 6%;
+    flex: 2 1 10%;
 }
 
 .status-bar-field:last-child {
-    flex: 1 1 25.5%;
+    flex: 1 1 24%;
 }
 
 #status-back-to-top-field {
@@ -1197,7 +1197,7 @@ body.error-page {
 	body.error-page {
     margin: 0;
     min-height: 100vh;
-}
+	}
 
 	.error-page #form_container {
 		position: absolute;
@@ -1208,7 +1208,7 @@ body.error-page {
 		height: 96px;
 		margin: 0;
 		box-sizing: border-box;
-}
+	}
 	
     #year {
         font-size: 0.7em;
