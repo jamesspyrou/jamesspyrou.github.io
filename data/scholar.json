@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b16c74cee3fbab59811ef7a",
+    "id": "6b1ff6a2136b1ac4835583d3",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/bPOPmmCniP1A6Va1JkHejciJlcEihmXorP08E6Ha2LQ/6b16c74cee3fbab59811ef7a.json",
-    "markdown_endpoint": "https://serpapi.com/searches/bPOPmmCniP1A6Va1JkHejciJlcEihmXorP08E6Ha2LQ/6b16c74cee3fbab59811ef7a.md",
-    "created_at": "2026-12-07 14:48:44 UTC",
-    "processed_at": "2026-12-07 14:48:44 UTC",
+    "json_endpoint": "https://serpapi.com/searches/NxLMhtiiVC7k-T648qkL7UimemVvmJpb6KSGgfTm7dA/6b1ff6a2136b1ac4835583d3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/NxLMhtiiVC7k-T648qkL7UimemVvmJpb6KSGgfTm7dA/6b1ff6a2136b1ac4835583d3.md",
+    "created_at": "2026-12-14 14:01:06 UTC",
+    "processed_at": "2026-12-14 14:01:06 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=GQLCniAAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/bPOPmmCniP1A6Va1JkHejciJlcEihmXorP08E6Ha2LQ/6b16c74cee3fbab59811ef7a.html",
-    "total_time_taken": 0.5
+    "raw_html_file": "https://serpapi.com/searches/NxLMhtiiVC7k-T648qkL7UimemVvmJpb6KSGgfTm7dA/6b1ff6a2136b1ac4835583d3.html",
+    "total_time_taken": 1.27
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -102,6 +102,20 @@
       "year": "2024"
     },
     {
+      "title": "Org 34167 rescues voltage dependence of mutant channels and normalizes hyperexcitability in HCN1 epilepsy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:Y0pCki6q_DkC",
+      "citation_id": "GQLCniAAAAAJ:Y0pCki6q_DkC",
+      "authors": "LE Bleakley, CE McKenzie, KP Aung, MS Soh, J Spyrou, IC Forster, ...",
+      "publication": "Epilepsia 66 (12), 5082-5095, 2025",
+      "cited_by": {
+        "value": 5,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10117180325238355329",
+        "serpapi_link": "https://serpapi.com/search.json?cites=10117180325238355329&engine=google_scholar&hl=en",
+        "cites_id": "10117180325238355329"
+      },
+      "year": "2025"
+    },
+    {
       "title": "Aberrant HCN4 channel expression: Impacts on neuronal excitability and implications for epilepsy pathogenesis",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:W7OEmFMy1HYC",
       "citation_id": "GQLCniAAAAAJ:W7OEmFMy1HYC",
@@ -112,20 +126,6 @@
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1346142500292308070",
         "serpapi_link": "https://serpapi.com/search.json?cites=1346142500292308070&engine=google_scholar&hl=en",
         "cites_id": "1346142500292308070"
-      },
-      "year": "2025"
-    },
-    {
-      "title": "Org 34167 rescues voltage dependence of mutant channels and normalizes hyperexcitability in HCN1 epilepsy",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GQLCniAAAAAJ&citation_for_view=GQLCniAAAAAJ:Y0pCki6q_DkC",
-      "citation_id": "GQLCniAAAAAJ:Y0pCki6q_DkC",
-      "authors": "LE Bleakley, CE McKenzie, KP Aung, MS Soh, J Spyrou, IC Forster, ...",
-      "publication": "Epilepsia 66 (12), 5082-5095, 2025",
-      "cited_by": {
-        "value": 4,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10117180325238355329",
-        "serpapi_link": "https://serpapi.com/search.json?cites=10117180325238355329&engine=google_scholar&hl=en",
-        "cites_id": "10117180325238355329"
       },
       "year": "2025"
     },
@@ -201,14 +201,14 @@
     "table": [
       {
         "citations": {
-          "all": 121,
-          "since_2021": 97
+          "all": 122,
+          "since_2021": 98
         }
       },
       {
         "h_index": {
-          "all": 4,
-          "since_2021": 4
+          "all": 5,
+          "since_2021": 5
         }
       },
       {
@@ -249,7 +249,7 @@
       },
       {
         "year": 2026,
-        "citations": 25
+        "citations": 26
       }
     ]
   },
