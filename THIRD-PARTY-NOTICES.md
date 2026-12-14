@@ -102,9 +102,10 @@ The following files used on this website are excluded from proprietary copyright
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
 ----------------------------------------------------------------------
-10. W3C CSS and HTML5 validation badges  
-	`files/valid-css-blue-v.svg`  
-	`files/valid-html5-blue-v.svg`  
-	Original source: https://www.w3.org/Icons/  
-	Organisation: World Wide Web Consortium (W3C).  
-	The HTML5 validation badge was adapted from the original W3C HTML 4.0 validation badge.  
+10. 80x15px CSS3 and HTML5 validation badges  
+	`valid_css3_blue.png`  
+	`valid_html5_blue.png`  
+	Source: https://web.archive.org/web/20131004043628/https://venturas.org/badges  
+	CSS3 and HTML5 validation badges in an 80x15px format, adapted from World Wide Web Consortium (W3C) validation badges. See: http://www.w3.org/QA/Tools/Icons  
+	The W3C logo is a registered trademark of the World Wide Web Consortium (W3C) and is used under a loose interpretation of the terms of use for W3C Validator logos. See: http://www.w3.org/Consortium/Legal/logo-usage-20000308.html  
+	Licence: Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0). See: https://creativecommons.org/licenses/by-sa/3.0/  
