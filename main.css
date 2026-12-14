@@ -1043,9 +1043,12 @@ body.error-page {
 #html-validator img,
 #css-validator img {
 	display: block;
-    height: 16px;
+    height: 15px;
     width: auto;
     border: 0;
+    image-rendering: pixelated;
+	position: relative;
+	top: 1px;
 }
 
 #app {
