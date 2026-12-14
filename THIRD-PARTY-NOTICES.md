@@ -102,7 +102,7 @@ The following files used on this website are excluded from proprietary copyright
 	Description: Icons from Win98SE, a Windows 98 SE-inspired icon theme for GNU/Linux.  
 
 ----------------------------------------------------------------------
-10. 80x15px CSS3 and HTML5 validation badges  
+10. CSS and HTML validation badges  
 	`valid_css3_blue.png`  
 	`valid_html5_blue.png`  
 	Source: https://web.archive.org/web/20131004043628/https://venturas.org/badges  
