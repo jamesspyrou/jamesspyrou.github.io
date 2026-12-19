@@ -456,7 +456,7 @@ fetch('/data/scholar.json')
     };
 
     function setActive(on) {
-        toggle.className = on ? 'nav_link_active' : 'nav_link';
+        toggle.className = on ? 'webamp-link-active' : 'webamp-link';
         toggle.setAttribute('aria-pressed', on ? 'true' : 'false');
     }
 

@@ -280,8 +280,7 @@ input[type="reset"].default:not(:disabled):active {
 }
 
 .nav_link,
-.nav_link_active,
-.nav_link2 {
+.nav_link_active {
     display: inline-flex;
     flex: 0 0 auto;
     align-items: center;
@@ -310,8 +309,7 @@ input[type="reset"].default:not(:disabled):active {
 .nav_link:active,
 .nav_link[aria-current="page"],
 .nav_link_active,
-.nav_link_active:active,
-.nav_link2:active {
+.nav_link_active:active {
     box-shadow:
         var(--border-sunken-outer),
         var(--border-sunken-inner);
@@ -324,14 +322,20 @@ input[type="reset"].default:not(:disabled):active {
     text-decoration: underline !important;
 }
 
-#webamp-toggle {
-    color: transparent !important; 
+#webamp-toggle { 
+	position: relative;
+	top: 1px;
+	color: transparent !important; 
+	text-decoration: none;
 }
 
-#webamp-toggle[aria-pressed="true"] {
-    box-shadow:
-        var(--border-sunken-outer),
-        var(--border-sunken-inner);
+#webamp-toggle.webamp-link-active { 
+	color: var(--text) !important; 
+	text-decoration: none;
+}
+
+.webamp-link-active:hover { 
+	text-decoration: underline !important;
 }
 
 .main_tab_wrapper {
@@ -1002,17 +1006,6 @@ body.error-page {
 #status-back-to-top-text { 
 	position: relative;
 	top: 1px;
-}
-
-#lofi-text { 
-	position: relative;
-	top: 1px;
-	color: blue;
-	text-decoration: none;
-}
-
-#lofi-text:hover { 
-	text-decoration: underline;
 }
 
 #status-current-page {
