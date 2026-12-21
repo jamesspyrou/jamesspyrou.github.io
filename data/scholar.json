@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2051ee9ab6f2d3c1f968b9",
+    "id": "6b290f13101391848babb79e",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/8tq-ZAqANCZ7GZdWROR3lv_PktF88TdnvdODzvEplvw/6b2051ee9ab6f2d3c1f968b9.json",
-    "markdown_endpoint": "https://serpapi.com/searches/8tq-ZAqANCZ7GZdWROR3lv_PktF88TdnvdODzvEplvw/6b2051ee9ab6f2d3c1f968b9.md",
-    "created_at": "2026-12-14 20:30:38 UTC",
-    "processed_at": "2026-12-14 20:30:38 UTC",
+    "json_endpoint": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.md",
+    "created_at": "2026-12-21 11:35:47 UTC",
+    "processed_at": "2026-12-21 11:35:47 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=GQLCniAAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/8tq-ZAqANCZ7GZdWROR3lv_PktF88TdnvdODzvEplvw/6b2051ee9ab6f2d3c1f968b9.html",
-    "total_time_taken": 1.27
+    "raw_html_file": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.html",
+    "total_time_taken": 7.46
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -52,7 +52,7 @@
       "authors": "J Spyrou, DK Gardner, AJ Harvey",
       "publication": "Stem cells international 2019 (1), 7360121, 2019",
       "cited_by": {
-        "value": 49,
+        "value": 50,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17922884805275636700",
         "serpapi_link": "https://serpapi.com/search.json?cites=17922884805275636700&engine=google_scholar&hl=en",
         "cites_id": "17922884805275636700"
@@ -201,8 +201,8 @@
     "table": [
       {
         "citations": {
-          "all": 122,
-          "since_2021": 98
+          "all": 123,
+          "since_2021": 99
         }
       },
       {
@@ -249,7 +249,7 @@
       },
       {
         "year": 2026,
-        "citations": 26
+        "citations": 27
       }
     ]
   },
