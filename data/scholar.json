@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b290f13101391848babb79e",
+    "id": "6b325b642106d4aae6157e09",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.json",
-    "markdown_endpoint": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.md",
-    "created_at": "2026-12-21 11:35:47 UTC",
-    "processed_at": "2026-12-21 11:35:47 UTC",
+    "json_endpoint": "https://serpapi.com/searches/2ZE9irKPqs6eWehm1yHGISPreCZR5Hv4q53RrpD_-iQ/6b325b642106d4aae6157e09.json",
+    "markdown_endpoint": "https://serpapi.com/searches/2ZE9irKPqs6eWehm1yHGISPreCZR5Hv4q53RrpD_-iQ/6b325b642106d4aae6157e09.md",
+    "created_at": "2026-12-28 12:51:48 UTC",
+    "processed_at": "2026-12-28 12:51:48 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=GQLCniAAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/gzQxc3FsM6emLWE3mwiGSRIpafo5BXinB85sIW0jRVg/6b290f13101391848babb79e.html",
-    "total_time_taken": 7.46
+    "raw_html_file": "https://serpapi.com/searches/2ZE9irKPqs6eWehm1yHGISPreCZR5Hv4q53RrpD_-iQ/6b325b642106d4aae6157e09.html",
+    "total_time_taken": 1.39
   },
   "search_parameters": {
     "engine": "google_scholar_author",
